@@ -44,7 +44,7 @@ Submitted to the Even Hub app store and entered in Even's "Create with Even Hub"
 
 React Native · Expo · TypeScript · Even Hub SDK · Vite
 
-https://github.com/user-attachments/assets/340b2b83-8a91-4648-aa95-30b00ed9e210
+https://github.com/user-attachments/assets/3ec740e3-14b1-41f8-a87f-6015e78f42df
 
 https://github.com/user-attachments/assets/135631a0-81a9-4bf2-b162-297e26e09216
 
