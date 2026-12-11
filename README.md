@@ -7,7 +7,7 @@ I'm looking for creative technologist roles, anywhere tech and storytelling meet
 ## Things I've built
 
 ### Alexandria
-My main project. Comedians and podcasters upload a set, and Alexandria finds the moments that actually got laughs, cuts them into vertical clips with captions, checks the lip sync and lines them up to post. It started because clipping my own shows took forever. Now it also runs the Milk the Bits channel on its own. The code is private because I'm turning it into a product.
+My main project. Comedians and podcasters upload a set, and Alexandria runs it through our own virality filter to find the moments worth posting (the strongest laughs, personal stories, strong hooks and more). Then it cuts them into vertical clips with captions, checks the lip sync and lines them up to post. It started because clipping my own shows took forever. Now it also runs the Milk the Bits channel on its own. The code is private because I'm turning it into a product.
 
 Python · ffmpeg · speech-to-text · LLMs · GPU rendering, at home and in the cloud
 
