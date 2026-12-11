@@ -1,40 +1,41 @@
-# Joshua Sussman · Creative Technologist
+# Hi, I'm Joshua
 
-Comedian, show host and builder, based in Zurich. I make things people can watch, play and use: AI video tools, games, and apps for smart glasses. I run the **Nerdy Comedy Show**, so I build with an audience in mind.
+I'm a comedian and a builder in Zurich. On stage I host the Nerdy Comedy Show. Off stage I make the tools, games and apps I wish existed, usually with some AI in the mix. I like taking an idea all the way: the code, the look, the trailer, and getting it in front of real people.
 
-**What I bring:** idea → working product, fast. I write code, design the look, make the trailer and put it in front of people.
+I'm looking for creative technologist roles, anywhere tech and storytelling meet.
 
----
+## Things I've built
 
-## Projects
+### Alexandria
+My main project. Comedians and podcasters upload a set, and Alexandria finds the moments that actually got laughs, cuts them into vertical clips with captions, checks the lip sync and lines them up to post. It started because clipping my own shows took forever. Now it also runs the Milk the Bits channel on its own. The code is private because I'm turning it into a product.
 
-### 🎬 Alexandria · AI clip studio *(my main project · private code)*
-Upload a stand-up set or podcast and get ready-to-post clips: transcripts, the best moments picked out, captions, finished renders and a posting queue. It also powers the *Milk the Bits* clip channel end to end.
-`Python` `ffmpeg` `AI` `video`
+Python Â· ffmpeg Â· speech-to-text Â· LLMs Â· GPU rendering, at home and in the cloud
 
-### 🌊 Rogue Wave · browser game
+### Rogue Wave
+A finished browser game. Plain HTML and JavaScript, no engine.
+
 <a href="https://sussman.itch.io/RW"><img src="media/rogue-wave-cover.jpg" width="480" alt="Rogue Wave"></a>
-A finished browser game in plain HTML/JS. **[Play it on itch.io](https://sussman.itch.io/RW)**
-`JavaScript` `HTML5`
 
-### 🦁 Crisis in Cape Town · superhero roguelite *(in development)*
-<a href="media/cape-town-trailer.mp4"><img src="media/cape-town-thumb.jpg" width="480" alt="Crisis in Cape Town trailer"></a>
-A superhero roguelite set in Cape Town, made in Godot: 32 playable heroes, enemy waves and bosses, and a campaign with an HQ, crisis dispatch and case files. Original characters and world; pixel-art sprites made with PixelLab, alongside licensed tile and effect packs.
-`Godot` `GDScript` `Python tools`
+**[Play it on itch.io](https://sussman.itch.io/RW)** Â· [Code](https://github.com/Joshua-Sussman/rogue-wave)
 
-### 📖 Word and Verse · iPhone app + smart-glasses app *(in development)*
-<a href="media/word-and-verse-trailer.mp4"><img src="media/word-and-verse-thumb.jpg" height="300" alt="Word and Verse trailer"></a> <a href="media/word-and-verse-g2-demo.mp4"><img src="media/word-and-verse-g2-thumb.jpg" height="300" alt="G2 glasses demo"></a>
-A Bible-verse app for iPhone, with a companion app for Even Realities G2 smart glasses.
-`React Native` `Expo` `TypeScript` `Even Hub SDK`
+### Crisis in Cape Town (in progress)
+A superhero roguelite set in Cape Town. 32 heroes, waves of enemies, bosses, and a campaign where you run the HQ and send heroes out to whatever's on fire. Built in Godot. The characters and world are mine; the pixel art is made with PixelLab, plus a few licensed tile and effect packs.
 
-### 🐝 BeeSmart · team project, Constructor Academy
-A digital loyalty-card platform with Apple Wallet passes. Team: Raphael Cordon, Vytas Urbelis, Erzsebet Erdei and me.
-**My part:** designed the BeeSmart logo and brand; built the home page, navigation and layout (React + Tailwind); planned the page flows and how the loyalty cards plug into Apple Wallet; and led the final presentation.
-`Django REST` `PostgreSQL` `React` `Docker`
+https://github.com/user-attachments/assets/135631a0-81a9-4bf2-b162-297e26e09216
 
----
+### Word and Verse (in progress)
+An iPhone app that teaches the big words of the Bible in plain language, plus a version for Even Realities G2 smart glasses, so today's word sits right in your line of sight.
 
-## Toolbox
-Python · TypeScript/JavaScript · React / React Native · Godot · Django · ffmpeg · Remotion · Claude Code · video editing and motion graphics
+React Native Â· Expo Â· TypeScript Â· Even Hub SDK
 
-📫 [LinkedIn](https://www.linkedin.com/in/joshuarsussman/) · Website coming soon
+https://github.com/user-attachments/assets/340b2b83-8a91-4648-aa95-30b00ed9e210
+
+https://github.com/user-attachments/assets/abf0b397-d8c2-4488-8a6a-01eaab0dad71
+
+### BeeSmart (team project, Constructor Academy)
+Digital loyalty cards that live in Apple Wallet. Four of us built it: Raphael Cordon, Vytas Urbelis, Erzsebet Erdei and me. I designed the logo and brand, built the home page and navigation in React and Tailwind, helped plan how the pages flow and how the cards get into Apple Wallet, and led our final presentation. [Code](https://github.com/Joshua-Sussman/beesmart)
+
+## Tools
+Python, TypeScript and JavaScript, React and React Native, Godot, Django, ffmpeg, Remotion, Claude Code, and a lot of video editing.
+
+Say hi on [LinkedIn](https://www.linkedin.com/in/joshuarsussman/). Website coming soon.
