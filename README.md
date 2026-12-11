@@ -19,7 +19,7 @@ My main project: an AI clip studio for podcasters, comedians and content creator
 
 I started building it while working on a podcast that ran for 12 years. I wanted a way to find and make great content from the whole archive without rewatching every episode. The Milk the Bits channel is made entirely with Alexandria and got 50,000+ views in its first week.
 
-**[alexandriaclips.com](https://alexandriaclips.com)**
+**[alexandriaclips.com](https://alexandriaclips.com)** · Python · ffmpeg · speech-to-text · LLMs · GPU rendering, at home and in the cloud
 
 <img src="media/alexandria-screens.jpg" width="900" alt="Alexandria: drop in a video, it finds your best moments, clips ready to post, more from every moment">
 
@@ -29,9 +29,7 @@ https://github.com/user-attachments/assets/43699475-b168-4e68-928c-ab387eb8a12b
 
 How it runs the Milk the Bits channel, from watching podcasts to posting on schedule:
 
-https://github.com/user-attachments/assets/e03063a3-4d54-47f6-acab-e095fec62a47
-
-Python · ffmpeg · speech-to-text · LLMs · GPU rendering, at home and in the cloud
+https://github.com/user-attachments/assets/079b01be-ee77-44e3-a17f-d39b6c06379e
 
 ### Rogue Wave
 A finished browser game. Plain HTML and JavaScript, no engine.
