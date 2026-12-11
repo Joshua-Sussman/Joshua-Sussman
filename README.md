@@ -21,27 +21,17 @@ I started building it while working on a podcast that ran for 12 years. I wanted
 
 **[alexandriaclips.com](https://alexandriaclips.com)** · Python · ffmpeg · speech-to-text · LLMs · GPU rendering, at home and in the cloud
 
-<img src="media/alexandria-screens.jpg" width="900" alt="Alexandria: drop in a video, it finds your best moments, clips ready to post, more from every moment">
+<a href="https://alexandriaclips.com"><img src="media/alexandria-site.jpg" width="700" alt="alexandriaclips.com"></a>
+
+<img src="media/alexandria-app.jpg" width="900" alt="Inside Alexandria: Moment Finder, a finished clip with cover choices, and the style picker">
 
 The trailer:
 
-https://github.com/user-attachments/assets/43699475-b168-4e68-928c-ab387eb8a12b
+https://github.com/user-attachments/assets/589d3266-105f-48fc-b8b5-ea5e05e09060
 
 How it runs the Milk the Bits channel, from watching podcasts to posting on schedule:
 
 https://github.com/user-attachments/assets/079b01be-ee77-44e3-a17f-d39b6c06379e
-
-### Rogue Wave
-A finished browser game. Plain HTML and JavaScript, no engine.
-
-<a href="https://sussman.itch.io/RW"><img src="media/rogue-wave-cover.jpg" width="480" alt="Rogue Wave"></a>
-
-**[Play it on itch.io](https://sussman.itch.io/RW)** · [Code](https://github.com/Joshua-Sussman/rogue-wave)
-
-### Crisis in Cape Town (in progress)
-A superhero roguelite set in Cape Town. 32 heroes, waves of enemies, bosses, and a campaign where you run the HQ and send heroes out to whatever's on fire. Built in Godot. The characters and world are mine; the pixel art is made with PixelLab, plus a few licensed tile and effect packs.
-
-https://github.com/user-attachments/assets/abf0b397-d8c2-4488-8a6a-01eaab0dad71
 
 ### Word and Verse (in progress)
 One Bible word a day, explained in plain language, on your phone and on your face. I built the iPhone app first, then took it to Even Realities G2 smart glasses, where today's word, its meaning and the verse sit right in your line of sight.
@@ -62,6 +52,18 @@ https://github.com/user-attachments/assets/c32fc009-aa77-4c8c-8516-d3391ad77bac
 <img src="media/beesmart-screens.jpg" width="720" alt="BeeSmart web app and phone screens">
 
 Digital loyalty cards that live in Apple Wallet. Four of us built it: Raphael Cordon, Vytas Urbelis, Erzsebet Erdei and me. I designed the logo and brand, built the home page and navigation in React and Tailwind, helped plan how the pages flow and how the cards get into Apple Wallet, and led our final presentation. [Code](https://github.com/Joshua-Sussman/beesmart)
+
+### Crisis in Cape Town (in progress)
+A superhero roguelite set in Cape Town. 32 heroes, waves of enemies, bosses, and a campaign where you run the HQ and send heroes out to whatever's on fire. Built in Godot. The characters and world are mine; the pixel art is made with PixelLab, plus a few licensed tile and effect packs.
+
+https://github.com/user-attachments/assets/abf0b397-d8c2-4488-8a6a-01eaab0dad71
+
+### Rogue Wave
+A finished browser game. Plain HTML and JavaScript, no engine.
+
+<a href="https://sussman.itch.io/RW"><img src="media/rogue-wave-cover.jpg" width="480" alt="Rogue Wave"></a>
+
+**[Play it on itch.io](https://sussman.itch.io/RW)** · [Code](https://github.com/Joshua-Sussman/rogue-wave)
 
 ## Tools
 Python, TypeScript and JavaScript, React and React Native, Godot, Django, ffmpeg, Remotion, Claude Code, and a lot of video editing.
