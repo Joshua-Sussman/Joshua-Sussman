@@ -1,4 +1,4 @@
-# Joshua Sussman — Creative Technologist
+# Joshua Sussman · Creative Technologist
 
 Comedian, show host and builder, based in Zurich. I make things people can watch, play and use: AI video tools, games, and apps for smart glasses. I run the **Nerdy Comedy Show**, so I build with an audience in mind.
 
@@ -9,12 +9,12 @@ Comedian, show host and builder, based in Zurich. I make things people can watch
 ## Projects
 
 ### 🎬 Alexandria · AI clip studio *(my main project · private code)*
-Upload a stand-up set or podcast and get ready-to-post clips: transcription, AI moment-finding, captions, rendering, lip-sync checks and a posting queue. Hybrid setup: home GPU plus cloud GPUs (Modal). It also runs **Milk Run**, an automated pipeline for the *Milk the Bits* clip channel.
-`Python` `ffmpeg` `faster-whisper` `Claude API` `Modal` `Remotion`
+Upload a stand-up set or podcast and get ready-to-post clips: transcripts, the best moments picked out, captions, finished renders and a posting queue. It also powers the *Milk the Bits* clip channel end to end.
+`Python` `ffmpeg` `AI` `video`
 
 ### 🌊 Rogue Wave · browser game
 <a href="https://sussman.itch.io/RW"><img src="media/rogue-wave-cover.jpg" width="480" alt="Rogue Wave"></a>
-A finished browser game in plain HTML/JS. **[Play it on itch.io](https://sussman.itch.io/RW)** · [Code](https://github.com/Joshua-Sussman/rogue-wave)
+A finished browser game in plain HTML/JS. **[Play it on itch.io](https://sussman.itch.io/RW)**
 `JavaScript` `HTML5`
 
 ### 🦁 Crisis in Cape Town · superhero roguelite *(in development)*
@@ -28,7 +28,7 @@ A Bible-verse app for iPhone, with a companion app for Even Realities G2 smart g
 `React Native` `Expo` `TypeScript` `Even Hub SDK`
 
 ### 🐝 BeeSmart · team project, Constructor Academy
-A digital loyalty-card platform with Apple Wallet passes. Team: Raphael Cordon, Vytas Urbelis, Erzsebet Erdei and me. [Code](https://github.com/Joshua-Sussman/beesmart)
+A digital loyalty-card platform with Apple Wallet passes. Team: Raphael Cordon, Vytas Urbelis, Erzsebet Erdei and me.
 **My part:** designed the BeeSmart logo and brand; built the home page, navigation and layout (React + Tailwind); planned the page flows and how the loyalty cards plug into Apple Wallet; and led the final presentation.
 `Django REST` `PostgreSQL` `React` `Docker`
 
