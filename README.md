@@ -21,6 +21,16 @@ I started building it while working on a podcast that ran for 12 years. I wanted
 
 **[alexandriaclips.com](https://alexandriaclips.com)**
 
+<img src="media/alexandria-screens.jpg" width="900" alt="Alexandria: drop in a video, it finds your best moments, clips ready to post, more from every moment">
+
+The trailer:
+
+https://github.com/user-attachments/assets/43699475-b168-4e68-928c-ab387eb8a12b
+
+How it runs the Milk the Bits channel, from watching podcasts to posting on schedule:
+
+https://github.com/user-attachments/assets/e03063a3-4d54-47f6-acab-e095fec62a47
+
 Python · ffmpeg · speech-to-text · LLMs · GPU rendering, at home and in the cloud
 
 ### Rogue Wave
