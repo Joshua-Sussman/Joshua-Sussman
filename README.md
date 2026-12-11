@@ -19,7 +19,7 @@ My main project: an AI clip studio for podcasters, comedians and content creator
 
 I started building it while working on a podcast that ran for 12 years. I wanted a way to find and make great content from the whole archive without rewatching every episode. The Milk the Bits channel is made entirely with Alexandria and got 50,000+ views in its first week.
 
-**[alexandriaclips.com](https://alexandriaclips.com)** · Python · ffmpeg · speech-to-text · LLMs · GPU rendering, at home and in the cloud
+**[alexandriaclips.com](https://alexandriaclips.com)** · Python · ffmpeg · speech-to-text · LLMs · cloud GPU rendering
 
 <a href="https://alexandriaclips.com"><img src="media/alexandria-site.jpg" width="700" alt="alexandriaclips.com"></a>
 
