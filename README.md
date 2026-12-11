@@ -21,7 +21,7 @@ A finished browser game. Plain HTML and JavaScript, no engine.
 ### Crisis in Cape Town (in progress)
 A superhero roguelite set in Cape Town. 32 heroes, waves of enemies, bosses, and a campaign where you run the HQ and send heroes out to whatever's on fire. Built in Godot. The characters and world are mine; the pixel art is made with PixelLab, plus a few licensed tile and effect packs.
 
-https://github.com/user-attachments/assets/135631a0-81a9-4bf2-b162-297e26e09216
+https://github.com/user-attachments/assets/abf0b397-d8c2-4488-8a6a-01eaab0dad71
 
 ### Word and Verse (in progress)
 An iPhone app that teaches the big words of the Bible in plain language, plus a version for Even Realities G2 smart glasses, so today's word sits right in your line of sight.
@@ -30,7 +30,7 @@ React Native · Expo · TypeScript · Even Hub SDK
 
 https://github.com/user-attachments/assets/340b2b83-8a91-4648-aa95-30b00ed9e210
 
-https://github.com/user-attachments/assets/abf0b397-d8c2-4488-8a6a-01eaab0dad71
+https://github.com/user-attachments/assets/135631a0-81a9-4bf2-b162-297e26e09216
 
 ### BeeSmart (team project, Constructor Academy)
 Digital loyalty cards that live in Apple Wallet. Four of us built it: Raphael Cordon, Vytas Urbelis, Erzsebet Erdei and me. I designed the logo and brand, built the home page and navigation in React and Tailwind, helped plan how the pages flow and how the cards get into Apple Wallet, and led our final presentation. [Code](https://github.com/Joshua-Sussman/beesmart)
