@@ -6,8 +6,20 @@ I'm looking for creative technologist roles, anywhere tech and storytelling meet
 
 ## Things I've built
 
-### Alexandria
-My main project. Comedians and podcasters upload a set, and Alexandria runs it through our own virality filter to find the moments worth posting (the strongest laughs, personal stories, strong hooks and more). Then it cuts them into vertical clips with captions, checks the lip sync and lines them up to post. It started because clipping my own shows took forever. Now it also runs the Milk the Bits channel on its own. The code is private because I'm turning it into a product.
+### [Alexandria](https://alexandriaclips.com)
+My main project: an AI clip studio for podcasters, comedians and content creators. Drop in a set or an episode, and Pharos, our bespoke virality filter, goes through every minute to find the moments worth posting (the strongest laughs, personal stories, strong hooks, clear payoffs and more). Then Alexandria cuts each one from your own footage:
+
+- tracks whoever's talking and keeps them in frame
+- color corrects the footage
+- captions every word as it's said, in your style
+- sync-checks every clip frame by frame
+- writes the covers, titles, descriptions and hashtags
+- learns your style through House Rules, and takes changes in plain words ("start on the question")
+- keeps your whole back catalog searchable, so it keeps finding new posts in old episodes
+
+I started building it while working on a podcast that ran for 12 years. I wanted a way to find and make great content from the whole archive without rewatching every episode. The Milk the Bits channel is made entirely with Alexandria and got 50,000+ views in its first week.
+
+**[alexandriaclips.com](https://alexandriaclips.com)**
 
 Python · ffmpeg · speech-to-text · LLMs · GPU rendering, at home and in the cloud
 
