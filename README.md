@@ -9,14 +9,14 @@ I'm looking for creative technologist roles, anywhere tech and storytelling meet
 ### Alexandria
 My main project. Comedians and podcasters upload a set, and Alexandria finds the moments that actually got laughs, cuts them into vertical clips with captions, checks the lip sync and lines them up to post. It started because clipping my own shows took forever. Now it also runs the Milk the Bits channel on its own. The code is private because I'm turning it into a product.
 
-Python Â· ffmpeg Â· speech-to-text Â· LLMs Â· GPU rendering, at home and in the cloud
+Python · ffmpeg · speech-to-text · LLMs · GPU rendering, at home and in the cloud
 
 ### Rogue Wave
 A finished browser game. Plain HTML and JavaScript, no engine.
 
 <a href="https://sussman.itch.io/RW"><img src="media/rogue-wave-cover.jpg" width="480" alt="Rogue Wave"></a>
 
-**[Play it on itch.io](https://sussman.itch.io/RW)** Â· [Code](https://github.com/Joshua-Sussman/rogue-wave)
+**[Play it on itch.io](https://sussman.itch.io/RW)** · [Code](https://github.com/Joshua-Sussman/rogue-wave)
 
 ### Crisis in Cape Town (in progress)
 A superhero roguelite set in Cape Town. 32 heroes, waves of enemies, bosses, and a campaign where you run the HQ and send heroes out to whatever's on fire. Built in Godot. The characters and world are mine; the pixel art is made with PixelLab, plus a few licensed tile and effect packs.
@@ -26,7 +26,7 @@ https://github.com/user-attachments/assets/135631a0-81a9-4bf2-b162-297e26e09216
 ### Word and Verse (in progress)
 An iPhone app that teaches the big words of the Bible in plain language, plus a version for Even Realities G2 smart glasses, so today's word sits right in your line of sight.
 
-React Native Â· Expo Â· TypeScript Â· Even Hub SDK
+React Native · Expo · TypeScript · Even Hub SDK
 
 https://github.com/user-attachments/assets/340b2b83-8a91-4648-aa95-30b00ed9e210
 
