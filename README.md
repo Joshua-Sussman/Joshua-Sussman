@@ -36,9 +36,13 @@ A superhero roguelite set in Cape Town. 32 heroes, waves of enemies, bosses, and
 https://github.com/user-attachments/assets/abf0b397-d8c2-4488-8a6a-01eaab0dad71
 
 ### Word and Verse (in progress)
-An iPhone app that teaches the big words of the Bible in plain language, plus a version for Even Realities G2 smart glasses, so today's word sits right in your line of sight. The glasses app is submitted to the Even Hub app store.
+One Bible word a day, explained in plain language, on your phone and on your face. I built the iPhone app first, then took it to Even Realities G2 smart glasses, where today's word, its meaning and the verse sit right in your line of sight.
 
-React Native · Expo · TypeScript · Even Hub SDK
+On the glasses: swipe the touchpad or ring to read page by page, tap the word to see its Greek, Hebrew or Latin roots, tap the verse to switch between ESV, NIV, NASB and KJV. It's fully offline, with all 407 entries bundled. Every screen of every entry is tested to fit the 576×288 green display, since the glasses give you one font at one size, so brightness does the job of typography.
+
+Submitted to the Even Hub app store and entered in Even's "Create with Even Hub" challenge.
+
+React Native · Expo · TypeScript · Even Hub SDK · Vite
 
 https://github.com/user-attachments/assets/340b2b83-8a91-4648-aa95-30b00ed9e210
 
