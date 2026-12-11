@@ -49,6 +49,10 @@ https://github.com/user-attachments/assets/3ec740e3-14b1-41f8-a87f-6015e78f42df
 https://github.com/user-attachments/assets/c32fc009-aa77-4c8c-8516-d3391ad77bac
 
 ### BeeSmart (team project, Constructor Academy)
+<img src="media/beesmart-logo.png" width="320" alt="BeeSmart logo">
+
+<img src="media/beesmart-screens.jpg" width="720" alt="BeeSmart web app and phone screens">
+
 Digital loyalty cards that live in Apple Wallet. Four of us built it: Raphael Cordon, Vytas Urbelis, Erzsebet Erdei and me. I designed the logo and brand, built the home page and navigation in React and Tailwind, helped plan how the pages flow and how the cards get into Apple Wallet, and led our final presentation. [Code](https://github.com/Joshua-Sussman/beesmart)
 
 ## Tools
